@@ -63,7 +63,7 @@ const Contact = () => (
       <div className="flex justify-center mt-4 space-x-6">
         {/* GitHub */}
         <a
-          href="https://github.com/AdinathBiradar01"
+          href="https://github.com/Sanchijamkar"
           target="_blank"
           rel="noopener noreferrer"
           className="text-gray-300 hover:text-white transition duration-300"
@@ -73,7 +73,7 @@ const Contact = () => (
 
         {/* LinkedIn */}
         <a
-          href="https://www.linkedin.com/in/adinath-biradar-aa121b232/"
+          href=" https://www.linkedin.com/in/sanchi-jamkar-32959134b/ "
           target="_blank"
           rel="noopener noreferrer"
           className="text-gray-300 hover:text-white transition duration-300"
@@ -83,7 +83,7 @@ const Contact = () => (
 
         {/* Twitter */}
         <a
-          href="https://x.com/Bir33035Adinath"
+          href="https"
           target="_blank"
           rel="noopener noreferrer"
           className="text-gray-300 hover:text-white transition duration-300"
@@ -95,7 +95,7 @@ const Contact = () => (
 
     {/* Optional Footer */}
     <footer className="mt-8 sm:mt-12 text-center text-gray-400 text-xs sm:text-sm">
-      <p>© 2024 Biradar Adinath | All Rights Reserved</p>
+      <p>© 2024 Jamkar Sanchi | All Rights Reserved</p>
     </footer>
   </section>
 );

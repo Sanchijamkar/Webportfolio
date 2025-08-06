@@ -44,7 +44,7 @@ const About = () => {
               {/* About Section */}
               <div className="space-y-4">
                 <h2 className="mt-6 text-4xl sm:text-5xl font-extrabold text-white tracking-wide">
-                  Hi, I'm <span className="text-blue-400">Adinath!</span>
+                  Hi, I'm <span className="text-blue-400">Sanchi!</span>
                 </h2>
                 <p className="mt-3 text-lg text-gray-300">
                   A <span className="text-blue-400 font-semibold">Full-Stack Developer</span>, exploring the synergy of <span className="text-purple-400 font-semibold">AI</span> and <span className="text-pink-400 font-semibold">Data Analytics</span>.
@@ -80,7 +80,7 @@ const About = () => {
                   Explore My Work
                 </Link>
                 <motion.a
-                  href="https://www.linkedin.com/in/adinath-biradar-aa121b232/"
+                  href=" https://www.linkedin.com/in/sanchi-jamkar-32959134b/"
                   className="px-6 py-3 border-2 border-blue-500 text-blue-400 font-semibold rounded-lg hover:bg-blue-500 hover:text-white transition duration-300"
                   whileHover={{ scale: 1.1 }}
                 >
@@ -136,28 +136,28 @@ const activities = [
     title: "Computer Engineering",
     description:
       "Pursuing Computer Engineering with a focus on cutting-edge technologies and practical applications.",
-    gradient: "from-blue-600 to-indigo-700",
+    gradient: "from-pink-600 to-indigo-700",
     icon: "/computer.png",
   },
   {
     title: "Web Development",
     description:
       "Building high-quality web applications with modern technologies and frameworks.",
-    gradient: "from-teal-500 to-cyan-600",
+    gradient: "from-pink-500 to-cyan-600",
     icon: "/code.png",
   },
   {
     title: "Learning DSA",
     description:
       "Enhancing algorithmic thinking and problem-solving with Data Structures and Algorithms.",
-    gradient: "from-orange-400 to-yellow-500",
+    gradient: "from-orange-400 to-red-500",
     icon: "/dsa.png",
   },
   {
     title: "Communication Skills",
     description:
       "Developing excellent communication skills to collaborate effectively with clients and teams.",
-    gradient: "from-purple-600 to-pink-600",
+    gradient: "from-yellow-600 to-pink-600",
     icon: "/communication.png",
   },
 ];

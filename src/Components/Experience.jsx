@@ -19,7 +19,7 @@ function Experience() {
         {/* Description */}
         <div className="text-center sm:text-left">
           <h3 className="text-xl sm:text-2xl font-semibold">Internship on AI</h3>
-          <p className="text-gray-300">AICTE - CSR initiative of Microsoft</p>
+          <p className="text-gray-300">Pantech Prolabs India Pvt. Ltd. </p>
           <p className="text-gray-400">Nov-Dec 2024</p>
           <p className="text-gray-400 mt-2">
             Focused on Artificial Intelligence (AI), aimed at enhancing skills
@@ -41,14 +41,14 @@ function Experience() {
         </div>
         {/* Description */}
         <div className="text-center sm:text-left">
-          <h3 className="text-xl sm:text-2xl font-semibold">Web Development Intern</h3>
-          <p className="text-gray-300">YBI Foundation Delhi</p>
-          <p className="text-gray-400">jan 24 - june  24</p>
+          <h3 className="text-xl sm:text-2xl font-semibold">Software Developer Intern</h3>
+          <p className="text-gray-300">Numetry Technology PVT.LTD Pune</p>
+          <p className="text-gray-400">feb 25 - aug  24</p>
           <p className="text-gray-400 mt-2">
             Developed responsive, user-friendly interfaces using HTML, CSS,
             and JavaScript. <br />
             Assisted with developing and maintaining server-side logic using
-            Node.js and Express, ensuring efficient performance.
+            Node.js and Express,React js and MERN Stack ensuring efficient performance.
           </p>
         </div>
       </div>

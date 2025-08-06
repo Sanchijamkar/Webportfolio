@@ -62,7 +62,7 @@ const SidebarContent = ({ isMobile }) => (
       {/* Profile Section */}
       <div className={`text-center ${isMobile ? 'mt-8' : ''}`}>
     <img
-      src={isMobile ? '/Photo adiii.jpg' : '/photo adiii.jpg'} // Use a different logo for mobile
+      src={isMobile ? '/profile.jpeg' : '/profile.jpeg'} // Use a different logo for mobile
       alt="Adinath Biradar"
       className={`${
         isMobile ? 'w-24 h-24 mb-6 mt-12' : 'w-32 h-32'
@@ -73,7 +73,7 @@ const SidebarContent = ({ isMobile }) => (
         isMobile ? 'text-2xl' : 'text-3xl'
       } font-semibold text-white`}
     >
-      ADINATH BIRADAR
+      SANCHI JAMKAR
     </h3>
     <p className="text-gray-400 mt-1">Computer Science Student</p>
     </div>
@@ -82,7 +82,7 @@ const SidebarContent = ({ isMobile }) => (
     <div className="space-y-6">
       <div>
         <h4 className="text-lg font-semibold text-gray-300">Email</h4>
-        <p className="text-gray-400">biradaradinath3@gmail.com</p>
+        <p className="text-gray-400">sanchijamkar01@gmail.com</p>
       </div>
       <div>
         <h4 className="text-lg font-semibold text-gray-300">Graduation Year
@@ -99,10 +99,10 @@ const SidebarContent = ({ isMobile }) => (
     <div className="space-y-4">
       <h4 className="text-lg font-semibold text-gray-300">Connect with Me</h4>
       <div className="flex space-x-6 justify-center">
-        <a href="https://github.com/AdinathBiradar01" target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-white transition duration-300">
+        <a href="https://github.com/Sanchijamkar" target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-white transition duration-300">
           <FaGithub size={30} />
         </a>
-        <a href="https://www.linkedin.com/in/adinath-biradar-aa121b232/" target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-white transition duration-300">
+        <a href="linkedin.com/in/sanchi-jamkar-32959134b/  " target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-white transition duration-300">
           <FaLinkedin size={30} />
         </a>
       </div>
@@ -110,7 +110,7 @@ const SidebarContent = ({ isMobile }) => (
 
     {/* Footer / Signature */}
     <footer className="mt-auto text-center text-sm text-gray-400">
-      <p>&#169; 2024 BIRADAR ADINATH. All Rights Reserved.</p>
+      <p>&#169; 2024 JAMKAR SANCHI. All Rights Reserved.</p>
     </footer>
   </div>
 );

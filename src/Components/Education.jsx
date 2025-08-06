@@ -5,18 +5,18 @@ const Education = () => {
   const timelineData = [
     {
       title: "MIT College Of Railway Engineering And Research, Barshi",
-      year: "2021 — 2025",
-      degree: "Bachelors in Technology (GPA: 9.13)",
+      year: "2022 — 2025",
+      degree: "Bachelors in Technology (GPA: 9.14)",
       field: "Computer Science and Engineering",
     },
     {
-      title: "Science College ,Nanded",
-      year: "2019 — 2021",
-      degree: "Higher Secondary School Certificate (Grade: A+)",
-      field: "Science (PCM)",
+      title: "Government Womens Polytechnic ,Tasgone",
+      year: "2019 — 2022",
+      degree: "Maharashtra State Board of Technical Education (Grade: A+)",
+      field: "Information Technology",
     },
     {
-      title: "Vidhya Vardhini High School,Udgir",
+      title: "Lal Bahadur High School,Udgir",
       year: "2019",
       degree: "Secondary School Certificate (Grade: A+)",
       field: "Matriculation",

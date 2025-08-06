@@ -6,25 +6,25 @@ const Portfolio = () => {
     
    // Add more projects here
     {
-      title: "Emotion Recognition Using Facial Analysis",
+      title: "Full Stack Realtime Chat App",
       description:
-        "This project focuses on recognizing human emotions based on facial expressions using Computer Vision.",
-      image: "/emotions.jpeg", // Replace with your project image URL
-      link: "https://github.com/AdinathBiradar01/Emotion-detection",
+        "Built a full-stack real-time chat app using MongoDB, Express.js, React.js, Node.js, and Socket.io. Features include user authentication, one-to-one and group messaging, online/offline status, typing indicators, and real-time message updates. Designed with a clean and responsive UI for a seamless chat experience.",
+      image: "/realtime.jpg", // Replace with your project image URL
+      link: "https://github.com/Sanchijamkar/Chat_App",
     },
     {
-      title: "Handwritten Digits Recognition",
+      title: "Youtube Clone",
       description:
-        "Handwritten digit recognition using MNIST dataset is a major project made with the help of Neural Network.",
-      image: "/digit.png", // Replace with your project image URL
-      link: "https://github.com/RohanGarad/Handwritten-Digits-Recognition",
+        "Built a full-stack video streaming platform inspired by YouTube using MongoDB, Express.js, React.js, and Node.js. Features include user authentication (Firebase), video upload, playback, likes/dislikes, comments, subscriptions, and search functionality. Integrated cloud storage for video hosting and used a responsive UI for an engaging user experience",
+      image: "/youtube.png", // Replace with your project image URL
+      link: "https://github.com/Sanchijamkar/YouTube_Clone",
     },
     {
-      title: "OTP Verification System",
+      title: "Real-Time Location Tracking App ",
       description:
-        "This project focuses on The OTP Verification System is a simple application that sends OTP to the user's registered mobile number.",
-      image: "/otp.png", // Replace with your project image URL
-      link: "https://github.com/AdinathBiradar01/OTP",
+        "Developed a real-time location tracking application using MongoDB, Express.js, React.js, and Node.js integrated with Google Maps API / Leaflet.js. Implemented live location sharing and tracking using WebSockets for real-time updates. Used JWT for secure login and a responsive UI for seamless map interaction across devices.",
+      image: "/locationmap.jpg", // Replace with your project image URL
+      link: "https://github.com/Sanchijamkar/Location_Map",
     }
 
   ];
